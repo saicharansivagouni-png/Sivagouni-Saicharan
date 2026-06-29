@@ -1,0 +1,6 @@
+{
+  "name": "Inti Bhojanam",
+  "description": "AI-Powered Catering & Event Meal Planner featuring custom menus, smart platter recommendations, order tracking, loyalty rewards, and the creative Aetheria Sound & Particle Generative Art Sandbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
